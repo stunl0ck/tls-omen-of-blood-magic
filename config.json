@@ -1,0 +1,17 @@
+{
+  "modId": "com.omenofbloodmagic.mod",
+  "modName": "Omen of Blood Magic",
+  "version": "1.0.0",
+  "author": "stunl0ck",
+  "description": "Adds a new Omen: All heroes gain the Blood Magic perk.",
+  "requireReload": "true",
+  "config": {
+    "SlotsCost": {
+      "type": "dropdown",
+      "options": ["0", "1", "2", "3"],
+      "value": "0",
+      "displayName": "Omen Slots",
+      "description": "How many slots the Omen takes up."
+    }
+  }
+}
